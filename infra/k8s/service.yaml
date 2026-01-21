@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: serene-boyd-e5a487c0eb-srv
+  namespace: apps-dev
+spec:
+  selector:
+    app: serene-boyd-e5a487c0eb
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
